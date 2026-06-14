@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/proxy/https\\:/(.*)",
+      "destination": "https://$1"
+    },
+    {
       "source": "/proxy/(.*)",
       "destination": "https://$1"
     }
